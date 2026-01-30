@@ -1,0 +1,27 @@
+[
+  {
+    "instruction": "Explain the concept clearly in a structured way.",
+    "input": "What is overfitting in machine learning?",
+    "output": "Definition:\n- Overfitting occurs when a model learns noise and details from the training data instead of general patterns.\n\nWhy it happens:\n- Model is too complex\n- Training data is too small\n\nHow to prevent it:\n- Use regularization\n- Collect more data\n- Apply cross-validation"
+  },
+  {
+    "instruction": "Explain the concept clearly in a structured way.",
+    "input": "What is underfitting in machine learning?",
+    "output": "Definition:\n- Underfitting occurs when a model is too simple to capture the underlying pattern in the data.\n\nWhy it happens:\n- Model is too simple\n- Important features are ignored\n\nHow to prevent it:\n- Increase model complexity\n- Add better features\n- Train longer"
+  },
+  {
+    "instruction": "Explain the concept clearly in a structured way.",
+    "input": "What is the bias-variance tradeoff?",
+    "output": "Definition:\n- The bias-variance tradeoff describes the balance between underfitting and overfitting.\n\nBias:\n- Error from overly simple assumptions\n\nVariance:\n- Error from sensitivity to training data\n\nGoal:\n- Find a balance that minimizes total error"
+  },
+  {
+    "instruction": "Explain the concept clearly in a structured way.",
+    "input": "What is gradient descent?",
+    "output": "Definition:\n- Gradient descent is an optimization algorithm used to minimize a loss function.\n\nHow it works:\n- Computes gradients\n- Updates weights in the opposite direction\n\nWhy it is used:\n- Efficient for large datasets\n- Works well with neural networks"
+  },
+  {
+    "instruction": "Explain the concept clearly in a structured way.",
+    "input": "What is a training and testing split?",
+    "output": "Definition:\n- Training and testing split divides data into two parts.\n\nTraining data:\n- Used to learn model parameters\n\nTesting data:\n- Used to evaluate performance\n\nWhy it is important:\n- Prevents overfitting\n- Measures generalization"
+  }
+]
